@@ -25,9 +25,9 @@ treinamento/
 *.jsonl
 *.zip
 
-# Heavy model checkpoints and generated priors (keep small weights/hermes.pt)
+# Heavy model checkpoints and generated priors (keep small hermes.pt)
 *.pt
-!weights/hermes.pt
+!acre/weights/hermes.pt
 *.npz
 olympus_weights/
 *_prior_*.json
@@ -35,10 +35,10 @@ olympus_weights/
 # Validation artifacts (keep preview frame for Campus Imersivo)
 validacao/
 validation_*/
-!validation_r931/
-!validation_r931/preview/
-!validation_r931/preview/state.json
-!validation_r931/preview/world.json
+!acre/validation_r931/
+!acre/validation_r931/preview/
+!acre/validation_r931/preview/state.json
+!acre/validation_r931/preview/world.json
 
 # OS / Editor
 .DS_Store

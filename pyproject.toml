@@ -1,0 +1,9 @@
+[project]
+name = "acre"
+version = "0.10.0"
+description = "ACRE — Plataforma Multiagente de Pesquisa Científica e Quantitativa Autônoma"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["acre"]
+testpaths = ["tests"]

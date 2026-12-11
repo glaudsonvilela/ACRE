@@ -65,33 +65,33 @@ pip install -r requirements.txt
 
 ### 2. Visualizar o Mapa (Campus Imersivo)
 
-O repositório já inclui um quadro gravado (`validation_r931/preview/`) para subir o painel imediatamente:
+O repositório já inclui um quadro gravado (`acre/validation_r931/preview/`) para subir o painel imediatamente:
 
 ```bash
-python3 preview_r931.py
+python3 acre/preview_r931.py
 # Abra no navegador: http://127.0.0.1:8056/
 ```
 
 ### 3. Executar testes unitários
 
 ```bash
-python3 -m unittest test_athena_core test_agora_r7 test_sophia_market
+PYTHONPATH=acre python3 -m unittest tests/test_athena_core.py tests/test_agora_r7.py tests/test_sophia_market.py
 ```
 
 ### 4. Usar os módulos de mercado e simulação
 
 ```bash
-# Inspecionar base diária instalada (data/btcusdt.csv)
-python3 atlas_r10.py inventory
+# Inspecionar base diária instalada (acre/data/btcusdt.csv)
+python3 acre/atlas_r10.py inventory
 
 # Broker virtual / probe de opções sobre snapshot local
-python3 sophia_market.py --help
+python3 acre/sophia_market.py --help
 
 # Laboratório DAEDALUS (treino/benchmark local)
-python3 daedalus_r10.py --help
+python3 acre/daedalus_r10.py --help
 ```
 
-> **Nota sobre dados e pesos pesados:** para manter o repositório leve e rápido para clonar, execuções longas (`runs/`), datasets brutos (`treinamento/`), backups e checkpoints grandes (`*.pt` exceto `weights/hermes.pt`) são ignorados via `.gitignore`. A documentação histórica completa de cada revisão (R1–R10) está preservada em [`docs/`](docs/).
+> **Nota sobre dados e pesos pesados:** para manter o repositório leve e rápido para clonar, execuções longas (`runs/`), datasets brutos (`treinamento/`), backups e checkpoints grandes (`*.pt` exceto `acre/weights/hermes.pt`) são ignorados via `.gitignore`. A documentação histórica completa de cada revisão (R1–R10) está preservada em [`docs/`](docs/).
 
 ---
 
@@ -99,18 +99,19 @@ python3 daedalus_r10.py --help
 
 ```text
 ACRE/
-├── assets/                          # Logo oficial e GIF do Campus Imersivo
-├── data/                            # Base diária BTC/USDT + manifesto SHA-256
-├── docs/                            # Documentação técnica histórica (R1 a R10)
-├── economia/                        # Módulos fiscais e de mercado interno
-├── validation_r931/preview/         # Quadro de referência para o preview local
-├── weights/                         # Pesos leves (hermes.pt)
-├── acre_st040_athena_cinematic.html # Interface 3D do Campus Imersivo
-├── acre_st040_athena.py             # Motor principal ATHENA
-├── atlas_market.py                  # Coletor read-only e store point-in-time
-├── sophia_market.py                 # Broker virtual orientado a eventos
-├── r109_cerberos.py                 # Mistura adaptativa de especialistas
-├── daedalus16.py                    # Transformer causal financeiro
-├── requirements.txt                 # Dependências Python
+├── acre/            # Núcleo executável Python (ATHENA, METIS, DAEDALUS, CERBEROS, ATLAS/SOPHIA)
+│   ├── data/        # Base diária BTC/USDT + manifesto SHA-256
+│   ├── economia/    # Módulos fiscais e de mercado interno
+│   ├── weights/     # Pesos leves (hermes.pt)
+│   ├── validation_r931/preview/      # Quadro de referência para o preview local
+│   ├── acre_st040_athena_cinematic.html  # Interface 3D do Campus Imersivo
+│   └── *.py         # Módulos principais do motor e laboratório
+├── assets/          # Logo oficial e GIF do Campus Imersivo
+├── docs/            # Documentação técnica histórica (R1 a R10)
+├── manifests/       # Checksums (*SHA256SUMS) e manifests JSON de instalação/formação
+├── scripts/         # Lançadores shell (*.sh)
+├── tests/           # Suíte de testes unitários e scripts de verificação
+├── pyproject.toml   # Configuração do projeto e pythonpath
+├── requirements.txt # Dependências Python
 └── README.md
 ```
