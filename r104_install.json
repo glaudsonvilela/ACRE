@@ -1,0 +1,26 @@
+{
+  "backup": "r104-backup-xd4_qomv",
+  "original": {
+    "r10_discovery.py": "1ff93fdf88bec44d02708bd820d9f1555fec595f62035a8d5b35b5b92a9ae679",
+    "verify_olympus.py": "f96c28af38cbc6cb173913b0b82ccef46d140c6479fbc637fd443b7557f3bbe6",
+    "athena_lab_r1.py": "99b51fa3e3d889038d61d70356ef0df7a3491b01f48ffdc49143bebbbef73c19",
+    "r93_episteme.py": "be039beabe4ae11ce52cd8e89a6f74bf25a0af52eeaaf16b7f861f2cd9f443d6",
+    "athena_prometheus.py": "69d30fdec9ed46d2fbded6c7a2da20cc787ba5b2807bafcb847985e6df2e126f",
+    "acre_st040_athena.py": "170849e6ef062c2680561a776fff9d5d9a9e2ada757c0474a60dabe7aaffab58"
+  },
+  "installed": {
+    "r10_discovery.py": "2212c8a60f65f9946481b705094496c7b10fd70188fdf3a07e5270dac7d1bf5f",
+    "verify_olympus.py": "5d0c5a6cd4d51b715fb2442af250aac3353e2adf60acf4df460c5aa743ab7f71",
+    "athena_lab_r1.py": "b35f90a7858d0e5223ec18a2b0435f2f19eb29a319d44e276b2a587587d15de2",
+    "r93_episteme.py": "b1cea6c37c1dbbecb3a723f1c8ac8c6e876487120e10069225c8dcb725817dd1",
+    "athena_prometheus.py": "81ac827fcf475a12b7e99fcb260278431d6054d55d34eff4beaa7c3863cb5ee7",
+    "acre_st040_athena.py": "4ebc1a0e615c74b758ee3cf3916ee09bdd53a72352ee7d6368f6000c859fb261",
+    "r104_prometheus.py": "2b092e105cdb176515741779c04662d56d635089f3489fb3bf75cbf07f96302d",
+    "r104_evolution.py": "71c1f3cf6eb3ef464b82d1d943c0e8a787c9d6b58c1d3e778b2aa3a0ac56880c",
+    "r104_prior_projects.json": "c03cde1e8823ec3d00c4f84850575399f7f57ae12e9b40a56bb9343e82b5c840",
+    "executar_r104.sh": "9a89bff9edcb9a858330efb1a9a79d9dd11769059b78cf912fa97948e772d397",
+    "test_r104.py": "4c19f82b846a260b2ad9e44fa2868236ef003db009469ae5a8bbcab142074528"
+  },
+  "manifest_sha256": "791e2b9ef5c95fc508e949961f0098c8e31aba4f93810c8acef28e4c178bf12a",
+  "previous_manifest_sha256": "fc3f148c29403fdaf2000dcde6b19444a0b83be1b851b743f26c4276b84373a3"
+}

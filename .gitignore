@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Runtime outputs, logs, and heavy datasets
+runs/
+treinamento/
+*-backup-*/
+*.log
+*.lock
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.jsonl
+*.zip
+
+# Heavy model checkpoints and generated priors (keep small weights/hermes.pt)
+*.pt
+!weights/hermes.pt
+*.npz
+olympus_weights/
+*_prior_*.json
+
+# Validation artifacts (keep preview frame for Campus Imersivo)
+validacao/
+validation_*/
+!validation_r931/
+!validation_r931/preview/
+!validation_r931/preview/state.json
+!validation_r931/preview/world.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

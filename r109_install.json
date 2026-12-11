@@ -1,0 +1,39 @@
+{
+  "backup": "r109-backup-jgnvndac",
+  "original": {
+    "acre_st039_finance_r2.py": "295fecf884ffd5786e215edd4e60ac426cc7b5647b7e0255225f11645cdb6735",
+    "acre_st039_native.py": "7b24fcd55d6cffd16433dc021545c0383297ac9e69cff2d8bb8d6d071ca2bcfc",
+    "acre_st039_oracle.py": "311bae7a1b1d24f58f44c9f12c602dff3ca988685a97b8f0dd456175b5d5769e",
+    "acre_st039_symbolic.py": "421d59b882102637bc46098e1450a222c318e4df63a5ec9cbfa7095976c01d40",
+    "acre_st040_athena.py": "45c25177b2e797ccfb8929cd0a5a1a96441c600f7b6656cf46f695dbcacc08af",
+    "athena_economy.py": "44b12e8cf3839e022c2c74f15755c2833aa6b87fc81e13d0f17a122d9d67d0a7",
+    "athena_lab_r1.py": "92702da9a026e68faa01993a4145bc504facdd8e76c183117a2596e8c3625b62",
+    "daedalus16.py": "24b3cbee3556f6bacaf9f35854a0bc19aec455467330f4af7af7ce01711f4367",
+    "executar_r108.sh": "3716d6c9d79eacc628556790f7b0217e322cd0576e2c47a260d3da0a9ae40d22",
+    "r108_logistikos.py": "8639e443a8a11ee6225f34242d132806adbcc51eaaedf491b648efdcf050b163",
+    "test_r107_world.py": "d7ca1d1d7555a6b654b99f32c459db26e5ed696dccdc865160f97493699da840",
+    "verify_olympus.py": "7dff89ddc4280196bc657fb4a1969e4568459431c5aa482c2807431caec8eda4"
+  },
+  "installed": {
+    "acre_st039_finance_r2.py": "9924f718a9dc92d09cda39edd5a27fb15377d5bde5ea124f86a5fd5e9fb48628",
+    "acre_st039_native.py": "c4301cf92ec9cdce934d7911f342ab3fcc90d6cd8c54d47c255178670b59ece3",
+    "acre_st039_oracle.py": "e277716a2b9b6e34d2e2caf75c01687b886453d7f16d6b61c2d3ebff686a1ff9",
+    "acre_st039_symbolic.py": "caef5ff527433e2a1396deaf7313df84cab6ee332b2e90f3fd293702941b02bf",
+    "acre_st040_athena.py": "4fdaaf120f6b8754aeee4dc8c7e872f8f4fbab3038cd39e2eaf5fba23bbb69ec",
+    "athena_economy.py": "a6e7d143c97cd8ca24b9fc979e5bcab0d7396bc3337e6a74255e022cdbb416ac",
+    "athena_lab_r1.py": "0070a8357bd51c8107b59530b6829814cde44b86b4bd3151da682e1e831ededa",
+    "daedalus16.py": "39656e2024d4ab2f4c542bf34e6e22f64cf0acaa49cffc2b532f6c2655312aa0",
+    "executar_r108.sh": "a739d90dd0d6d875754b22881474e4f1789f165ad6fdb681bc90c055bbaa4f67",
+    "executar_r109.sh": "004e65df339faed0d6c206890d95c32730be7d496e7259252ddafbc9db615d4a",
+    "r108_logistikos.py": "4e871bb080830de29d8e6071d33027434bafc153bd9fa34370600d03bf632e2f",
+    "r109_metis_curriculum.py": "d7efadfbe87f31caa87382ec91aba10d9ce465a25100231b7e5c121aeae11d9e",
+    "r109_modular.py": "f4ec5dc90439ae4f450759318959c2866a25459df510f70e05cdebef2ac650ea",
+    "r109_science.py": "ed0497ac9694fe6be3311f60b501d5f9f31095c4d8341b90eabc450162a92e68",
+    "replay_r109.py": "5d160a3abd8cc53a78ae0213ef52f89646125402c930ffff4f0d3e28972d89cf",
+    "test_r107_world.py": "de4494bf7f6ed39344a08ef19d65bfb12538743e2c82fd227288a3778b914714",
+    "test_r109.py": "52916f7b200e7b2ad7cee6ad0683c617b9556317d74bf34a5b117f3096105c69",
+    "verify_olympus.py": "c0d501c92f9698a838030849e03a4a8d2df01ec1418f21eaafd2c1f22658b68c"
+  },
+  "manifest_sha256": "ce54dfeecf2eded5ed2add36f7d3b9126895f942bea8e30a12cd3f9c05b237da",
+  "previous_manifest_sha256": "f502795ecfd41f26559f837800ce4f3884d118c6ea018a67759ffc9866871833"
+}

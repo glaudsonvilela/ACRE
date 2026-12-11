@@ -1,0 +1,29 @@
+{
+  "version": "cerberos/2-large",
+  "backup": "cerberos-large-backup-7873w_y1",
+  "payload": {
+    "acre_st039_oracle.py": "34ae69531ca15ba0071cfc3389070ffa5b137afe8b03e66a191981bb2a895159",
+    "acre_st040_athena.py": "4126ebf8d354b0a4f4100f6791c1a5c72bb908a72d24c26f7d3e652ec2bd23bd",
+    "athena_agora_r7.py": "a7235ec41e408caf1bba9f9d5e008adc9dd4ed313b1299023c98aa3e159bcd8d",
+    "athena_core.py": "bd21d4157654c3fc93b5c3db8fd7fe3616ad16b940add49f47922bf35cee7dfe",
+    "athena_lab_r1.py": "a424ec453627f3d0474c53b9ee8a33f333fe5fe969fac254c95a58750bcc1ef6",
+    "cerberos_ops.py": "e6f47616e388e0db09f3b8a08af886c7dc4ffc6ab945750bd8beb15e9357e6ac",
+    "executar_cerberos.sh": "271def2b238030e83b9bafeb8d8b8da8f015c83f49e2f7eb957fb0d5777701c9",
+    "r109_cerberos.py": "738954a00c2d254cd2ff4165b762e174664a98a56a4f7a9ad1c900c24d4a9e0a",
+    "test_cerberos.py": "932114efb32ddce57a011039f6e85fd9e4257bd5b29bf40b1af8008c1a3f6afb",
+    "test_cerberos_large_ops.py": "75b7d2861285beb60f19f30abec6d8e2087be60d6d7c6c5d2fc8343f3f7891b5"
+  },
+  "original": {
+    "athena_agora_r7.py": "846488872d3ddc8ef5c66576ea7c419999c02151a96520c7d2576b20d8d2e034",
+    "r109_cerberos.py": "207fba4fb2be51473d03d0fc770438074e1c8a70e026df27beb3ea788ed6e005",
+    "acre_st040_athena.py": "a9baf487910e14ed5bc9e5dda6ff7caeb89bdad96e89dfa1ab16d6c9cac80700",
+    "executar_cerberos.sh": "0ccd4c583def9db826143c964fab555cb33163c13126a6a36b2c4c3a45022431",
+    "athena_core.py": "9bab86af0292e92cb499ae2cfd96b647cae50c805a49272d607121ae9f934c01",
+    "athena_lab_r1.py": "0070a8357bd51c8107b59530b6829814cde44b86b4bd3151da682e1e831ededa",
+    "acre_st039_oracle.py": "e277716a2b9b6e34d2e2caf75c01687b886453d7f16d6b61c2d3ebff686a1ff9",
+    "test_cerberos.py": "ac608b9a9793883e0ffc0c0ae95027adef1d8b89459d6f70021ef4ca30f888b8"
+  },
+  "previous_manifest_sha256": "a7052133ec86bae80b8363e483027086a544e9a22048d61acf6b5cca3e4c5475",
+  "manifest_sha256": "36eaccdfa82f02fbde09de6970bdbbfc7666607b59c3f54f825c4f0a1698d8c0",
+  "previous_marker_sha256": "be630176966d09fa4515c8eb16f72c076e26a48db72283093760118a5f79c4a0"
+}

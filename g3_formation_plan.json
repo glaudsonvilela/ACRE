@@ -1,0 +1,82 @@
+{
+  "train": [
+    0,
+    12000,
+    1109101
+  ],
+  "validation": [
+    0,
+    2000,
+    1109201
+  ],
+  "new_id": [
+    2000,
+    2000,
+    1109301
+  ],
+  "new_ood": [
+    2000,
+    2000,
+    1109401
+  ],
+  "new_typed": [
+    0,
+    2000,
+    1109501
+  ],
+  "test_families": [
+    "log_coupling",
+    "rotated_ridge",
+    "quadratic_gate",
+    "plateau",
+    "multiscale_interference"
+  ],
+  "train_families": [
+    "linear",
+    "product",
+    "hinge",
+    "curvature",
+    "oscillation",
+    "mixed",
+    "tanh",
+    "rational",
+    "radial",
+    "gated",
+    "chirp_train"
+  ],
+  "validation_transfer_families": [
+    "double_hinge",
+    "scaled_rational",
+    "smooth_plateau"
+  ],
+  "replay": {
+    "test_id": [
+      2000,
+      2000,
+      1099301
+    ],
+    "test_ood": [
+      2000,
+      2000,
+      1099401
+    ],
+    "test_typed": [
+      0,
+      2000,
+      1099501
+    ]
+  },
+  "promotion": {
+    "no_auto_activation": true,
+    "ood_positive": true,
+    "typed_positive": true,
+    "min_delta_vs_g2": 0,
+    "noninferiority_vs_cv": 0.005,
+    "missed_positive_tolerance": 0.02,
+    "exploration_positive": true,
+    "q_exact_preservation": true,
+    "all_foundation_outputs_identical": true,
+    "paired_ci_report_only": true
+  },
+  "note": "replay historical G2 tests diagnostic only. New holdout is predeclared synthetic, not secret. Random control cannot be promoted."
+}

@@ -1,0 +1,11 @@
+{
+  "backup": "cerberos-100-backup-07hjhx_k",
+  "new": {
+    "executar_cerberos.sh": "c9bfd175e53ec3fe522be84675c6d3a3b951fabeea9ad7cf8f02f9a90ec77a7d",
+    "r109_metis_g3_runtime.py": "3b7d8bd8b3ac25edf16751d92dc01c00584e042443618e52aaa6a3fd2a785102",
+    "verify_olympus.py": "abceffcd05ed0f43bc8893758ae95ca7aff5941527e16d9d234cb5b3b8650c94"
+  },
+  "previous_manifest_sha256": "36eaccdfa82f02fbde09de6970bdbbfc7666607b59c3f54f825c4f0a1698d8c0",
+  "manifest_sha256": "9608d41cdfb96efd384e17c312b49fbe382ce42f83b75b34c78dd43e5655a24f",
+  "previous_marker_sha256": "8e5129d31b59619d59deea4adfcb7f592de9acde74fd17fbd5ac54e543983a4e"
+}

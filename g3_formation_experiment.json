@@ -1,0 +1,27 @@
+{
+  "version": "metis-r109-g3/1",
+  "profile": "full",
+  "diagnostic": false,
+  "protocol": {
+    "metis_g3.py": "148302f0f27dcacb50eceab31c96d57d6bb8273cc8db7a5326b42cb74997c293",
+    "treinar_g3.py": "f777b82863d5e1aab7290c7608614e9a6f3e9a54687576cc9df7778308b41729",
+    "metis_generalization.py": "6d79f668e14a04d74a4413e67d5277cc8d61eae5401fd471a6826275614e07d8",
+    "metis_heads.py": "da2dc87042541bd5d27d97089580f9996fb4232e55c1f0f1ed01e38d852d49f1",
+    "metis_curriculum.py": "6c554e79c9c5fde44e2805c5ebdeb653978624b84de9ef1861a01c6239f86a1d",
+    "treinar_cabecas.py": "d2e90e473a2784999407778951ab43ffe327249ce3f7f9cb72295e243eb5325e",
+    "train_generalization.py": "45b8c7dc192d7f02962ed09f4e811207ee701610687d3e7bba795a1048ee8a5a",
+    "engine_hashes.json": "80947e341a86ef6b71fcfc9de123bb4e43799a535cbce319567ab8f4bdad9509",
+    "historical/manifest.json": "84eaf362abb7c2bbd0523f93ea055229f62bb261ba39d06c84254826d7540bcb"
+  },
+  "body_tensor_sha": "b0d0b13d539507a81ae446627c6f1eccd5a5b141ff2785ca269b78611b9649ca",
+  "random_tensor_sha": "94bf7773c0bc1cc111ba4100a895376b8a84221bc57608a5fbe86c9f0dfc9de3",
+  "foundation_sha": "2edcc73ea8530573304c60e88d2552a71f13e711a0723ea2bc47d54574ec4c56",
+  "epochs": 6,
+  "training_seeds": [
+    11091,
+    11092,
+    11093
+  ],
+  "device": "cpu",
+  "torch": "2.15.0+cpu"
+}
