@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/acre-logo.png" alt="ACRE Logo" width="760" />
+  <img src="assets/acre-logo.png" alt="ACRE Logo" width="360" />
 </p>
 
 <p align="center">
