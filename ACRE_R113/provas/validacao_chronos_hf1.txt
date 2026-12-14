@@ -1,0 +1,12 @@
+R111.8 CHRONOS HF1
+Validação local em Python 3.12, PyTorch 2.15 CPU e websockets 15.0.1.
+
+Os 31 testes da versão inicial e 13 testes adicionais passaram.
+Os testes adicionais verificam a mensagem original, a saída por sinal, o uso do registro alternativo, a reserva de disco, a idade do quadro, a perda da sequência e o limite de reinício do piloto. As rotinas usam arquivos temporários e processos simulados.
+
+Em dois ensaios adicionais, o produtor e o leitor do CHRONOS, o banco SQLite, o alinhamento dos três mercados e a validação da gravação rodaram com um relógio de tempo real. As consultas de abertura e o transporte WebSocket foram substituídos por dados sintéticos locais.
+
+1. Com uma interrupção intencional de COIN-M aos 61 segundos, o leitor exibiu o motivo de desconexão e 61 quadros. A sessão não foi selada.
+2. O fluxo sem interrupção passou pelo aquecimento e 90 segundos de observação. Os 98 quadros e 5.148 eventos foram conferidos. O número de eventos varia com o agendamento.
+
+Os ensaios não usaram o computador do usuário, o acesso real à Binance, o fork da Base ou a API NVIDIA. Não identificam por si só o motivo de uma ocorrência no SSD.

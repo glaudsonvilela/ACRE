@@ -1,0 +1,13 @@
+Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation
+Panel JS initialized
+wireState 56 de 81 vínculos · ciclo 11 56
+Paths 56
+Link vertices { start: 0, count: 1568 }
+Checked 2D + 3D 11 standard 56 56 de 81 vínculos · ciclo 11
+Checked 2D + 3D 11 low 24 24 de 81 vínculos · ciclo 11
+Checked 2D + 3D 11 high 81 81 de 81 vínculos · ciclo 11
+Checked 2D + 3D 11 standard 56 56 de 81 vínculos · ciclo 11
+Checked 2D + 3D 11 standard 0 Comunicações ocultas
+Checked 2D + 3D 11 standard 56 56 de 81 vínculos · ciclo 11
+Checked 2D + 3D 11 standard 0 0 de 81 vínculos · ciclo 11
+R1118_PANEL_OK

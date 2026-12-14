@@ -1,0 +1,677 @@
+{
+  "genius12": {
+    "scope": "paper",
+    "session": "8e1ea57c4c1ab7a998d0bc1a0c46965f42ee3efc4e273c1f42d1d063b5209edf",
+    "seed": 42,
+    "variant": "genius12",
+    "tick": 15,
+    "population": 100,
+    "counts": {
+      "births": 100,
+      "projects": 156,
+      "g3_abster": 233,
+      "metis_custo": 510,
+      "route_local": 870,
+      "metis_livre": 990,
+      "g3_sugerir": 1267,
+      "mv43": 1500,
+      "forecasts": 57,
+      "scheduled": 691,
+      "scheduled_logistikos": 67,
+      "scheduled_chaos": 83,
+      "scheduled_daedalus": 145,
+      "literature_read": 72,
+      "scheduled_estudo": 66,
+      "questions": 267,
+      "local": 109,
+      "abstentions": 62,
+      "scheduled_cost_screen": 83,
+      "scheduled_mutate_execution": 22,
+      "scheduled_counter_signal": 52,
+      "source": 69,
+      "searches": 225,
+      "not_scheduled": 24,
+      "unsupported_source": 6,
+      "math_tests": 56,
+      "independent_replays": 691,
+      "second_reviews": 691,
+      "ablation_flat": 691,
+      "pok_market_published": 559,
+      "peer_market_evidence_delivered": 1733,
+      "completed": 691,
+      "valid": 691,
+      "terminal_closed": 559,
+      "complete_trades": 559,
+      "invites": 67,
+      "forecast_resolved": 55,
+      "forecast_correct": 11,
+      "hits": 194,
+      "scheduled_qualification": 27,
+      "genius_reuse": 66,
+      "scheduled_prometheus": 11,
+      "paired": 388,
+      "same": 201,
+      "study_tested": 47,
+      "better": 124,
+      "terminal_flat": 132,
+      "worse": 63,
+      "qualification_tests": 233,
+      "supported": 81,
+      "route_consultar": 630,
+      "scheduled_peer_recombine": 52,
+      "peer_applied": 52,
+      "personal_action": 212,
+      "accepted": 51,
+      "teach": 56,
+      "scheduled_transfer": 18,
+      "tasks": 47,
+      "scheduled_contract": 44,
+      "cultural_action": 62,
+      "finished_tasks": 44,
+      "projects_closed": 56,
+      "scheduled_genius": 21,
+      "declined": 12,
+      "paid_tasks": 4,
+      "novel_counterproof": 2,
+      "composition_limit": 1,
+      "expired_contracts": 1
+    },
+    "biblioteca": {
+      "acervo": 84,
+      "desde_ms": 1797199304090,
+      "hash_fichas": "d33a3fbce413bdbf76d314b30bb12741eb62dd2f951100f5d95ba51147efa58b",
+      "consultas": 72,
+      "fontes_distintas": 5,
+      "novas_distintas": 0,
+      "por_fonte": {
+        "1011.6402v3": {
+          "leituras": 15,
+          "agendadas": 15,
+          "operacoes_fechadas": 0
+        },
+        "1904.04912v3": {
+          "leituras": 31,
+          "agendadas": 31,
+          "operacoes_fechadas": 31
+        },
+        "1905.05023v1": {
+          "leituras": 2,
+          "agendadas": 2,
+          "operacoes_fechadas": 2
+        },
+        "2212.06888v7": {
+          "leituras": 20,
+          "agendadas": 14,
+          "operacoes_fechadas": 14
+        },
+        "2407.16103v2": {
+          "leituras": 4,
+          "agendadas": 4,
+          "operacoes_fechadas": 0
+        }
+      }
+    },
+    "novelty": {
+      "families": 317,
+      "patterns": 18,
+      "prefix": 7
+    },
+    "markets": {
+      "spot": {
+        "closed": 141,
+        "positive": 12,
+        "net": "-88.8406504",
+        "fees": "58.3882504"
+      },
+      "um": {
+        "closed": 210,
+        "positive": 106,
+        "net": "-71.77875768",
+        "fees": "113.76195768"
+      },
+      "cm": {
+        "closed": 208,
+        "positive": 98,
+        "net": "-0.0007931101412095719789066340922",
+        "fees": "0.00130290"
+      }
+    },
+    "studies": {
+      "chaos_par": 83,
+      "chaos_igual": 67,
+      "estudo_par": 66,
+      "estudo_igual": 47,
+      "cost_screen_par": 62,
+      "cost_screen_melhor": 55,
+      "mutate_execution_par": 21,
+      "mutate_execution_pior": 8,
+      "counter_signal_par": 52,
+      "counter_signal_melhor": 25,
+      "mutate_execution_igual": 9,
+      "estudo_melhor": 15,
+      "estudo_pior": 4,
+      "counter_signal_pior": 27,
+      "prometheus_par": 11,
+      "prometheus_melhor": 4,
+      "cost_screen_pior": 7,
+      "peer_recombine_par": 52,
+      "peer_recombine_igual": 40,
+      "chaos_melhor": 15,
+      "peer_recombine_melhor": 4,
+      "mutate_execution_melhor": 4,
+      "contract_par": 41,
+      "contract_igual": 37,
+      "prometheus_igual": 1,
+      "peer_recombine_pior": 8,
+      "prometheus_pior": 6,
+      "contract_melhor": 2,
+      "contract_pior": 2,
+      "chaos_pior": 1
+    },
+    "orders_real": false,
+    "online_training": false
+  },
+  "genius12_rotativo": {
+    "scope": "paper",
+    "session": "8e1ea57c4c1ab7a998d0bc1a0c46965f42ee3efc4e273c1f42d1d063b5209edf",
+    "seed": 42,
+    "variant": "genius12_rotativo",
+    "tick": 15,
+    "population": 100,
+    "counts": {
+      "births": 100,
+      "projects": 158,
+      "g3_abster": 225,
+      "metis_custo": 510,
+      "route_local": 860,
+      "metis_livre": 990,
+      "g3_sugerir": 1275,
+      "mv43": 1500,
+      "forecasts": 63,
+      "scheduled": 662,
+      "scheduled_logistikos": 62,
+      "scheduled_chaos": 89,
+      "scheduled_daedalus": 140,
+      "literature_read": 65,
+      "scheduled_estudo": 63,
+      "questions": 299,
+      "local": 109,
+      "abstentions": 48,
+      "scheduled_cost_screen": 71,
+      "scheduled_mutate_execution": 23,
+      "scheduled_counter_signal": 46,
+      "source": 56,
+      "unsupported_source": 2,
+      "not_scheduled": 19,
+      "searches": 216,
+      "math_tests": 58,
+      "independent_replays": 661,
+      "second_reviews": 661,
+      "ablation_flat": 661,
+      "pok_market_published": 533,
+      "peer_market_evidence_delivered": 1670,
+      "completed": 661,
+      "valid": 661,
+      "terminal_closed": 533,
+      "complete_trades": 533,
+      "invites": 67,
+      "forecast_resolved": 62,
+      "forecast_correct": 12,
+      "hits": 185,
+      "scheduled_qualification": 20,
+      "genius_reuse": 54,
+      "scheduled_prometheus": 10,
+      "paired": 381,
+      "same": 192,
+      "study_tested": 36,
+      "better": 120,
+      "terminal_flat": 128,
+      "worse": 69,
+      "qualification_tests": 205,
+      "supported": 76,
+      "route_consultar": 640,
+      "scheduled_peer_recombine": 57,
+      "peer_applied": 57,
+      "personal_action": 245,
+      "accepted": 57,
+      "teach": 71,
+      "scheduled_transfer": 15,
+      "scheduled_genius": 19,
+      "tasks": 52,
+      "projects_closed": 58,
+      "scheduled_contract": 47,
+      "declined": 7,
+      "cultural_action": 59,
+      "finished_tasks": 47,
+      "novel_counterproof": 5,
+      "paid_tasks": 13
+    },
+    "biblioteca": {
+      "acervo": 84,
+      "desde_ms": 1797199304090,
+      "hash_fichas": "d33a3fbce413bdbf76d314b30bb12741eb62dd2f951100f5d95ba51147efa58b",
+      "consultas": 65,
+      "fontes_distintas": 11,
+      "novas_distintas": 0,
+      "por_fonte": {
+        "1011.6402v3": {
+          "leituras": 4,
+          "agendadas": 4,
+          "operacoes_fechadas": 0
+        },
+        "1105.3115v5": {
+          "leituras": 1,
+          "agendadas": 1,
+          "operacoes_fechadas": 1
+        },
+        "1412.4503v3": {
+          "leituras": 5,
+          "agendadas": 5,
+          "operacoes_fechadas": 5
+        },
+        "1512.03492v1": {
+          "leituras": 4,
+          "agendadas": 4,
+          "operacoes_fechadas": 4
+        },
+        "1601.00991v3": {
+          "leituras": 13,
+          "agendadas": 13,
+          "operacoes_fechadas": 0
+        },
+        "1808.03668v6": {
+          "leituras": 4,
+          "agendadas": 4,
+          "operacoes_fechadas": 0
+        },
+        "1904.04912v3": {
+          "leituras": 15,
+          "agendadas": 15,
+          "operacoes_fechadas": 15
+        },
+        "2108.09750v1": {
+          "leituras": 3,
+          "agendadas": 1,
+          "operacoes_fechadas": 1
+        },
+        "2208.06046v6": {
+          "leituras": 2,
+          "agendadas": 2,
+          "operacoes_fechadas": 2
+        },
+        "2212.06888v7": {
+          "leituras": 8,
+          "agendadas": 8,
+          "operacoes_fechadas": 8
+        },
+        "2407.16103v2": {
+          "leituras": 6,
+          "agendadas": 6,
+          "operacoes_fechadas": 0
+        }
+      }
+    },
+    "novelty": {
+      "families": 320,
+      "patterns": 19,
+      "prefix": 7
+    },
+    "markets": {
+      "spot": {
+        "closed": 142,
+        "positive": 9,
+        "net": "-90.4630387",
+        "fees": "56.1923387"
+      },
+      "um": {
+        "closed": 199,
+        "positive": 108,
+        "net": "-30.01352670",
+        "fees": "107.58302670"
+      },
+      "cm": {
+        "closed": 192,
+        "positive": 94,
+        "net": "-0.0005535692304522626821963587598",
+        "fees": "0.00118861"
+      }
+    },
+    "studies": {
+      "chaos_par": 89,
+      "chaos_igual": 72,
+      "estudo_par": 63,
+      "estudo_igual": 36,
+      "cost_screen_par": 48,
+      "cost_screen_melhor": 41,
+      "mutate_execution_par": 23,
+      "mutate_execution_pior": 13,
+      "counter_signal_par": 46,
+      "counter_signal_melhor": 26,
+      "mutate_execution_igual": 4,
+      "estudo_melhor": 18,
+      "counter_signal_pior": 20,
+      "prometheus_par": 10,
+      "prometheus_melhor": 3,
+      "cost_screen_pior": 7,
+      "peer_recombine_par": 57,
+      "peer_recombine_igual": 46,
+      "estudo_pior": 9,
+      "chaos_melhor": 12,
+      "peer_recombine_melhor": 6,
+      "prometheus_igual": 2,
+      "contract_par": 45,
+      "contract_igual": 32,
+      "mutate_execution_melhor": 6,
+      "contract_pior": 5,
+      "prometheus_pior": 5,
+      "contract_melhor": 8,
+      "peer_recombine_pior": 5,
+      "chaos_pior": 5
+    },
+    "orders_real": false,
+    "online_training": false
+  },
+  "conjunto": {
+    "scope": "paper",
+    "session": "8e1ea57c4c1ab7a998d0bc1a0c46965f42ee3efc4e273c1f42d1d063b5209edf",
+    "seed": 42,
+    "variant": "conjunto",
+    "tick": 15,
+    "population": 100,
+    "counts": {
+      "births": 100,
+      "projects": 136,
+      "g3_abster": 231,
+      "metis_custo": 510,
+      "route_local": 837,
+      "metis_livre": 990,
+      "g3_sugerir": 1269,
+      "mv43": 1500,
+      "forecasts": 75,
+      "scheduled": 650,
+      "scheduled_logistikos": 64,
+      "scheduled_chaos": 89,
+      "scheduled_daedalus": 140,
+      "literature_read": 54,
+      "g84_read": 28,
+      "g84_context": 25,
+      "not_scheduled": 39,
+      "questions": 271,
+      "local": 98,
+      "abstentions": 68,
+      "scheduled_cost_screen": 89,
+      "scheduled_mutate_execution": 21,
+      "scheduled_counter_signal": 51,
+      "scheduled_estudo": 29,
+      "source": 65,
+      "searches": 218,
+      "math_tests": 66,
+      "independent_replays": 647,
+      "second_reviews": 647,
+      "ablation_flat": 647,
+      "pok_market_published": 521,
+      "peer_market_evidence_delivered": 1614,
+      "completed": 647,
+      "valid": 647,
+      "terminal_closed": 521,
+      "complete_trades": 521,
+      "invites": 70,
+      "forecast_resolved": 71,
+      "forecast_correct": 22,
+      "hits": 187,
+      "scheduled_qualification": 19,
+      "genius_reuse": 62,
+      "scheduled_prometheus": 11,
+      "paired": 359,
+      "same": 165,
+      "better": 125,
+      "terminal_flat": 126,
+      "worse": 69,
+      "study_tested": 18,
+      "qualification_tests": 184,
+      "supported": 64,
+      "route_consultar": 663,
+      "scheduled_peer_recombine": 51,
+      "peer_applied": 51,
+      "personal_action": 236,
+      "accepted": 59,
+      "g84_scheduled": 3,
+      "teach": 51,
+      "scheduled_transfer": 18,
+      "scheduled_genius": 25,
+      "tasks": 52,
+      "g84_closed": 2,
+      "projects_closed": 36,
+      "declined": 9,
+      "scheduled_contract": 43,
+      "cultural_action": 37,
+      "finished_tasks": 43,
+      "novel_counterproof": 6,
+      "paid_tasks": 15
+    },
+    "biblioteca": {
+      "acervo": 84,
+      "desde_ms": 1797199304090,
+      "hash_fichas": "d33a3fbce413bdbf76d314b30bb12741eb62dd2f951100f5d95ba51147efa58b",
+      "consultas": 54,
+      "fontes_distintas": 31,
+      "novas_distintas": 21,
+      "por_fonte": {
+        "1011.6402v3": {
+          "leituras": 3,
+          "agendadas": 3,
+          "operacoes_fechadas": 0
+        },
+        "1105.3115v5": {
+          "leituras": 1,
+          "agendadas": 1,
+          "operacoes_fechadas": 1
+        },
+        "1412.4503v3": {
+          "leituras": 4,
+          "agendadas": 4,
+          "operacoes_fechadas": 4
+        },
+        "1512.03492v1": {
+          "leituras": 2,
+          "agendadas": 2,
+          "operacoes_fechadas": 2
+        },
+        "1601.00991v3": {
+          "leituras": 6,
+          "agendadas": 6,
+          "operacoes_fechadas": 0
+        },
+        "1904.04912v3": {
+          "leituras": 2,
+          "agendadas": 2,
+          "operacoes_fechadas": 2
+        },
+        "1905.05023v1": {
+          "leituras": 1,
+          "agendadas": 1,
+          "operacoes_fechadas": 1
+        },
+        "2108.09750v1": {
+          "leituras": 1,
+          "agendadas": 1,
+          "operacoes_fechadas": 1
+        },
+        "2212.06888v7": {
+          "leituras": 5,
+          "agendadas": 5,
+          "operacoes_fechadas": 5
+        },
+        "2407.16103v2": {
+          "leituras": 1,
+          "agendadas": 1,
+          "operacoes_fechadas": 0
+        },
+        "G001": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G005": {
+          "leituras": 3,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G012": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G013": {
+          "leituras": 1,
+          "agendadas": 1,
+          "operacoes_fechadas": 0
+        },
+        "G016": {
+          "leituras": 1,
+          "agendadas": 1,
+          "operacoes_fechadas": 1
+        },
+        "G021": {
+          "leituras": 1,
+          "agendadas": 1,
+          "operacoes_fechadas": 1
+        },
+        "G025": {
+          "leituras": 2,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G029": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G033": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G035": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G045": {
+          "leituras": 4,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G046": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G053": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G057": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G058": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G059": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G061": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G065": {
+          "leituras": 2,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G067": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G068": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        },
+        "G069": {
+          "leituras": 1,
+          "agendadas": 0,
+          "operacoes_fechadas": 0
+        }
+      }
+    },
+    "novelty": {
+      "families": 322,
+      "patterns": 19,
+      "prefix": 7
+    },
+    "markets": {
+      "spot": {
+        "closed": 124,
+        "positive": 4,
+        "net": "-89.8115656",
+        "fees": "54.7439656"
+      },
+      "um": {
+        "closed": 208,
+        "positive": 109,
+        "net": "-68.23905822",
+        "fees": "114.70335822"
+      },
+      "cm": {
+        "closed": 189,
+        "positive": 87,
+        "net": "-0.0007992489435014581640983984888",
+        "fees": "0.00120056"
+      }
+    },
+    "studies": {
+      "chaos_par": 89,
+      "chaos_igual": 71,
+      "cost_screen_par": 68,
+      "cost_screen_melhor": 64,
+      "mutate_execution_par": 20,
+      "mutate_execution_pior": 13,
+      "counter_signal_par": 51,
+      "counter_signal_melhor": 26,
+      "mutate_execution_igual": 5,
+      "estudo_par": 29,
+      "estudo_igual": 18,
+      "estudo_melhor": 3,
+      "counter_signal_pior": 25,
+      "prometheus_par": 11,
+      "prometheus_melhor": 3,
+      "cost_screen_pior": 4,
+      "peer_recombine_par": 51,
+      "peer_recombine_igual": 42,
+      "estudo_pior": 8,
+      "chaos_melhor": 13,
+      "peer_recombine_melhor": 5,
+      "peer_recombine_pior": 4,
+      "prometheus_igual": 4,
+      "contract_par": 40,
+      "contract_igual": 25,
+      "prometheus_pior": 4,
+      "mutate_execution_melhor": 2,
+      "contract_pior": 6,
+      "contract_melhor": 9,
+      "chaos_pior": 5
+    },
+    "orders_real": false,
+    "online_training": false
+  }
+}

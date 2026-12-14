@@ -12,11 +12,12 @@ __pycache__/
 venv/
 env/
 
-# Runtime outputs, logs, and heavy datasets
+# Runtime outputs, sessions, logs, and locks (never inside ACRE_R113 package)
+R112-DADOS/
+R113-*/
 runs/
 treinamento/
 *-backup-*/
-*.log
 *.lock
 *.sqlite
 *.sqlite-journal
@@ -24,21 +25,6 @@ treinamento/
 *.sqlite-shm
 *.jsonl
 *.zip
-
-# Heavy model checkpoints and generated priors (keep small hermes.pt)
-*.pt
-!acre/weights/hermes.pt
-*.npz
-olympus_weights/
-*_prior_*.json
-
-# Validation artifacts (keep preview frame for Campus Imersivo)
-validacao/
-validation_*/
-!acre/validation_r931/
-!acre/validation_r931/preview/
-!acre/validation_r931/preview/state.json
-!acre/validation_r931/preview/world.json
 
 # OS / Editor
 .DS_Store

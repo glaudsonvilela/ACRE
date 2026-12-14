@@ -1,0 +1,4 @@
+g84_controle auditado True 15 ciclos 31 fontes distintas chamadas simuladas 12 operações encerradas 521
+Campos diferentes do controle histórico []
+conjunto auditado True 15 ciclos 31 fontes distintas chamadas simuladas 12 operações encerradas 530
+Economia {"regra": "maximo_liquido_v1", "premios": 93, "reembolsos": 101, "contratos_pagos": 0, "por_pesquisa": 0, "por_revisao": 0, "lucro_autor": 8.758847, "lucro_ajudante": 0.0, "reembolso": 2.4659, "turnos": 37.5, "consultas": 1.1977, "tesouro": 27.472953, "em_circulacao": 9972.527047, "conservado": true}

@@ -1,0 +1,125 @@
+{
+  "escopo": "Ensaio técnico local, sem ordens reais e sem uso da NVIDIA. Os eventos ao vivo aqui são sintéticos. Não são os dados do SSD do usuário.",
+  "captura_simulada": {
+    "segundos": 90,
+    "hf1": {
+      "error": "CaptureError: cm | ValueError: funding time | depth_ms=107 mark_ms=269 fila=0 update_id=581",
+      "frames": 90,
+      "status": "FAILED",
+      "teaching_eligible": false
+    },
+    "hf2": {
+      "passed": true,
+      "session_id": "f4043778e0c66141fd62e6b56fe888ccddbbb51aa9c3234df940eed08ede23fc",
+      "frames": 98,
+      "tail": "9761659861bc6615376139c212d1b1f7507968063bda055942bbccdc66312859",
+      "raw_events": 5148,
+      "funding_paused_frames": {
+        "USD-M": 6,
+        "COIN-M": 6
+      }
+    }
+  },
+  "piloto_simulado": {
+    "segundos": 240.00018866699997,
+    "populacao": 100,
+    "fontes_simuladas": [
+      "REST",
+      "WebSocket",
+      "ATLAS",
+      "DEX",
+      "API"
+    ],
+    "captura": {
+      "frames": 248,
+      "funding_paused_frames": {
+        "COIN-M": 6,
+        "USD-M": 6
+      },
+      "passed": true,
+      "raw_events": 13054,
+      "session_id": "9eca18466c8d5e99084636baf3959f571952fcd6b2b1dca3cdb9c2fbb4e3e80b",
+      "tail": "71ebd19595cd5b233451eb1e3e3195f4a517870481d8af5cf42ef4a8b808c030"
+    },
+    "auditoria": {
+      "archived": 468,
+      "distinct_policies": 410,
+      "episodes": 449,
+      "events": 2859,
+      "head": "df40d7e192e72ccc86ec10ad31381d9d47e6d4a9495ef45088d487e94cfa7ee9",
+      "open_or_waiting": 19,
+      "pairs_reviewed": 443,
+      "passed": true,
+      "reuse_links": 91,
+      "tape": "c6fa3385325846d9465963f901b5dcaa4934a0f06b00e5dad23984010730b15c"
+    },
+    "chamadas_mock": 4,
+    "propostas_adiadas": {
+      "um": 82,
+      "cm": 71
+    },
+    "carteiras_congeladas": 6,
+    "motivo": "exit incomplete",
+    "controle": "Nos seis episódios repetidos em memória, só a quantidade na melhor oferta de venda de COIN-M na saída mudou de 1 para 2 contratos. O original ficou intacto.",
+    "resultados_controle": [
+      {
+        "id": 9,
+        "frame": 20,
+        "CM_1": "invalid",
+        "CM_2": "closed"
+      },
+      {
+        "id": 47,
+        "frame": 44,
+        "CM_1": "invalid",
+        "CM_2": "closed"
+      },
+      {
+        "id": 160,
+        "frame": 127,
+        "CM_1": "invalid",
+        "CM_2": "closed"
+      },
+      {
+        "id": 254,
+        "frame": 216,
+        "CM_1": "invalid",
+        "CM_2": "closed"
+      },
+      {
+        "id": 442,
+        "frame": 245,
+        "CM_1": "invalid",
+        "CM_2": "closed"
+      },
+      {
+        "id": 453,
+        "frame": 234,
+        "CM_1": "invalid",
+        "CM_2": "closed"
+      }
+    ],
+    "invalidos_por_funding": 0
+  },
+  "replay_gravacao": {
+    "braco": "full",
+    "semente": 42,
+    "quadros": 3610,
+    "ciclos": 149,
+    "auditoria": {
+      "archived": 6754,
+      "distinct_policies": 5628,
+      "episodes": 6728,
+      "events": 49552,
+      "head": "79e0bf73b69ae62cd92b51c0606a369776271e9a7e980be84b401c2a42971e3b",
+      "open_or_waiting": 26,
+      "pairs_reviewed": 6728,
+      "passed": true,
+      "reuse_links": 1656,
+      "tape": "e4d2592f20d0447f1dc7da7331c6ad383c36d7de7f1cfc992c61a0fbcd91823e"
+    },
+    "carteiras": 120,
+    "congeladas": 0,
+    "comparacao": "HF1 e HF2 iguais em todos os campos do relatório salvo o tempo de execução. Os arquivos de eventos, agendamentos, episódios, pendências, catálogo, API, seleção e contratos são idênticos."
+  }
+}

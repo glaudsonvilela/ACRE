@@ -3,51 +3,52 @@
 </p>
 
 <p align="center">
-  <strong>Plataforma Multiagente de Pesquisa Científica e Quantitativa Autônoma</strong>
+  <strong>Colônia ACRE · R113 — Missão Mercado em Simulação PAPER, Economia &amp; Nemotron</strong>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Versão-R113-0EA5E9?style=for-the-badge" alt="R113" />
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-Neural%20Engines-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Three.js-Campus%20Imersivo-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/SQLite-Audit%20%26%20Tape-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/NEAT-1.1.0-10B981?style=for-the-badge" alt="NEAT" />
-  <img src="https://img.shields.io/badge/Market-Binance%20%7C%20Deribit-F59E0B?style=for-the-badge" alt="Market Data" />
-  <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-6366F1?style=for-the-badge" alt="Status" />
+  <img src="https://img.shields.io/badge/PyTorch-36.5M%20Params-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Three.js-Campus%20Vivo-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/LLM-Nemotron%20120B-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Nemotron" />
+  <img src="https://img.shields.io/badge/Mercados-Spot%20%7C%20USD--M%20%7C%20COIN--M%20%7C%20DEX-F59E0B?style=for-the-badge" alt="Markets" />
+  <img src="https://img.shields.io/badge/Modo-PAPER%20Auditável-10B981?style=for-the-badge" alt="PAPER Mode" />
 </p>
 
 ---
 
-## Mapa em Funcionamento — Campus Imersivo
+## Mapa em Funcionamento — Campus Vivo
 
 <p align="center">
-  <img src="assets/acre-campus-map.gif" alt="ACRE Campus Imersivo em funcionamento" width="840" />
+  <img src="assets/acre-campus-map.gif" alt="ACRE Campus Vivo em funcionamento" width="840" />
 </p>
 
-> Visualização interativa em tempo real (Three.js / WebGL) da colônia de agentes científicos **ATHENA**, exibindo movimentação, atividade de pesquisa, créditos, deliberações e telemetria do ecossistema.
+> Visualização interativa em tempo real (Three.js / WebGL) da colônia de **100 agentes autônomos**, exibindo operações por mercado, vínculos do Oráculo/PoK, colaborações e telemetria das redes neurais.
 
 ---
 
-## Resumo do Projeto
+## Nova Missão (R113)
 
-O **ACRE** (*ACRE-ST-040 / ATHENA*) é um laboratório experimental de pesquisa científica e financeira multiagente. Em vez de otimizar um único modelo isolado, o sistema simula uma **sociedade de agentes pesquisadores** que formulam hipóteses, compilam instrumentos financeiros em DSL/AST restrita, testam estratégias em dados históricos e sintéticos, criticam descobertas de pares e evoluem ao longo de gerações.
+O **ACRE (R113)** evoluiu para uma **missão focada em mercados financeiros reais em simulação PAPER**, combinando incentivos econômicos rigorosos, **5 redes neurais pré-treinadas** (36,5M parâmetros em CPU), acervo científico **GENIUS** e consultas controladas ao **NVIDIA Nemotron (`nvidia/nemotron-3.5-super-vl-120b-a12b`)**.
 
-Todo o pipeline é **auditável e determinístico** (hashes SHA-256 encadeados, logs estruturados, separação estrita entre desenvolvimento e reserva de avaliação) e opera **exclusivamente em modo de pesquisa/simulação** — sem envio de ordens reais nem uso de capital real.
+- **Economia orientada a lucro líquido realizado:** pesquisar, revisar e obter contraprovas gera reputação científica, mas **não transfere créditos**. Créditos da tesouraria (em milionésimos inteiros) só são pagos quando uma operação realizada, auditada por duas colegas, eleva a carteira PAPER acima do seu **máximo histórico anterior** (*high-watermark*).
+- **Defesa e colaboração auditadas:** abstenções úteis ou perdas menores frente a um controle simultâneo podem reembolsar parte do custo do turno; ajudantes só recebem fatia do prêmio se melhorarem de fato a alternativa da contratante.
+- **Três mercados + DEX local:** execução PAPER em **Spot (USDT)**, **USD-M Futures (USDT)**, **COIN-M Futures (BTC)** e validação em fork local **Anvil (DEX)**, sem envio de ordens reais nem uso de capital real.
+- **Integridade criptográfica total:** todo o pacote `ACRE_R113/` é verificado por `SHA256SUMS` na inicialização, com liquidações (`settlement`) e recibos auditáveis no Oráculo.
 
 ---
 
-## Arquitetura e Módulos Principais
+## Módulos Principais (`ACRE_R113/`)
 
-| Módulo | Arquivos-chave | Papel no Sistema |
-| :--- | :--- | :--- |
-| **ATHENA Runtime** | `acre_st040_athena.py`, `athena_core.py`, `athena_lab_r1.py` | Motor principal da colônia: turnos científicos, créditos digitais, mérito, carreira, genealogia e seleção. |
-| **AGORA & PROMETHEUS** | `athena_agora_r7.py`, `athena_prometheus.py`, `acre_st039_oracle.py` | Memória coletiva (*MNEMOSYNE*), oráculo de fatos deduplicados, sessões de revisão e consultas isoladas/mockadas. |
-| **HEPHAESTUS** | `athena_hephaestus.py`, `r10_instruments.py` | Compilador seguro de instrumentos e regras de estratégia em AST limitada (sem execução arbitrária). |
-| **METIS & MEDUZA** | `metis_neural.py`, `r109_metis_g3_runtime.py`, `meduza.py` | Fundações neurais, ensembles G1/G2/G3 e plasticidade/modulação de decisão (compatível com NEAT). |
-| **DAEDALUS** | `daedalus16.py`, `daedalus_r10.py` | Transformer causal próprio (~4M parâmetros) gerador de programas na gramática financeira, sem LLM externa. |
-| **CERBEROS** | `r109_cerberos.py`, `cerberos_ops.py` | Mistura adaptativa de especialistas + aprendizado residual entre pares com avaliação prequencial em *shadow*. |
-| **ATLAS & SOPHIA Market** | `atlas_market.py`, `sophia_market.py`, `atlas_r10.py` | Coleta *read-only* de endpoints públicos (Binance Spot/Futures e Deribit), *point-in-time tape* em SQLite e broker virtual orientado a eventos. |
-| **Campus Imersivo** | `acre_st040_athena_cinematic.html`, `preview_r931.py` | Painel visual local em Three.js/WASM alimentado por `/world` e `/state`. |
+| Pasta / Módulo | Função |
+| :--- | :--- |
+| **`src/`** | Motor principal (`principal.py`, `colonia.py`, `economia.py`, `creditos.py`, `agora.py`, `campanha.py`), relógio e funding (`r111_chronos.py`, `funding.py`), execução PAPER/DEX (`r111_paper.py`, `r111_dex.py`, `r1115_execution.py`), painel **Campus Vivo** (`campus.html`, `painel.py`) e **103 testes** (`teste*.py`). |
+| **`redes/`** | Ensemble neural completo (**36,5M parâmetros**): `METIS`, `MEDUZA`, `DAEDALUS`, `HERMES` e `CHAOS_G3.pt`, com manifestos de integridade. |
+| **`genius/`** | Acervo de literatura científica (84 referências indexadas com LSA em `lsa.npz` e catálogo em `CATALOGO.md`). |
+| **`dados/` & `experimento/`** | Fitas gravadas de mercado público e conjuntos de propostas/resultados para replays determinísticos comparativos. |
+| **`pesos/`** | Pesos compactos de controle (`*.npz`). |
+| **`evidencias/` & `provas/`** | Relatórios auditados dos replays (12/12 e 13/12), validações do Campus e CHRONOS. |
 
 ---
 
@@ -63,35 +64,31 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 2. Visualizar o Mapa (Campus Imersivo)
-
-O repositório já inclui um quadro gravado (`acre/validation_r931/preview/`) para subir o painel imediatamente:
+### 2. Verificar integridade (SHA-256) e rodar os 103 testes
 
 ```bash
-python3 acre/preview_r931.py
-# Abra no navegador: http://127.0.0.1:8056/
+cd ACRE_R113
+bash executar_r113.sh check
+# Saída esperada: R113_CHECK_OK
 ```
 
-### 3. Executar testes unitários
+### 3. Rodar replays comparativos locais (sem API externa)
+
+Compara os braços `g84_controle` (R112 GENIUS), `so_economia`, `so_nemotron` e `conjunto` (R113) sobre as fitas gravadas:
 
 ```bash
-PYTHONPATH=acre python3 -m unittest tests/test_athena_core.py tests/test_agora_r7.py tests/test_sophia_market.py
+bash executar_r113.sh comparar --sem-quadro
+bash executar_r113.sh comparar --referencia --bracos g84_controle,conjunto --sem-quadro
 ```
 
-### 4. Usar os módulos de mercado e simulação
+### 4. Iniciar campanha PAPER de 60 minutos (com painel Campus Vivo)
 
 ```bash
-# Inspecionar base diária instalada (acre/data/btcusdt.csv)
-python3 acre/atlas_r10.py inventory
-
-# Broker virtual / probe de opções sobre snapshot local
-python3 acre/sophia_market.py --help
-
-# Laboratório DAEDALUS (treino/benchmark local)
-python3 acre/daedalus_r10.py --help
+bash executar_r113.sh teste --porta 8062
+# Painel local: http://127.0.0.1:8062/
 ```
 
-> **Nota sobre dados e pesos pesados:** para manter o repositório leve e rápido para clonar, execuções longas (`runs/`), datasets brutos (`treinamento/`), backups e checkpoints grandes (`*.pt` exceto `acre/weights/hermes.pt`) são ignorados via `.gitignore`. A documentação histórica completa de cada revisão (R1–R10) está preservada em [`docs/`](docs/).
+> Consulte [`ACRE_R113/LEIA_ME.md`](ACRE_R113/LEIA_ME.md) para detalhes completos das regras econômicas, recuperação de sessões (`recuperar`), tabela de resultados dos replays e pré-requisitos de campanha ao vivo.
 
 ---
 
@@ -99,19 +96,20 @@ python3 acre/daedalus_r10.py --help
 
 ```text
 ACRE/
-├── acre/            # Núcleo executável Python (ATHENA, METIS, DAEDALUS, CERBEROS, ATLAS/SOPHIA)
-│   ├── data/        # Base diária BTC/USDT + manifesto SHA-256
-│   ├── economia/    # Módulos fiscais e de mercado interno
-│   ├── weights/     # Pesos leves (hermes.pt)
-│   ├── validation_r931/preview/      # Quadro de referência para o preview local
-│   ├── acre_st040_athena_cinematic.html  # Interface 3D do Campus Imersivo
-│   └── *.py         # Módulos principais do motor e laboratório
-├── assets/          # Logo oficial e GIF do Campus Imersivo
-├── docs/            # Documentação técnica histórica (R1 a R10)
-├── manifests/       # Checksums (*SHA256SUMS) e manifests JSON de instalação/formação
-├── scripts/         # Lançadores shell (*.sh)
-├── tests/           # Suíte de testes unitários e scripts de verificação
-├── pyproject.toml   # Configuração do projeto e pythonpath
-├── requirements.txt # Dependências Python
+├── ACRE_R113/              # Pacote íntegro da missão R113 (validado por SHA256SUMS)
+│   ├── dados/              # Fita gravada de mercado público
+│   ├── evidencias/         # Resumos auditados e logs dos replays
+│   ├── experimento/        # Conjuntos experimentais de referência
+│   ├── genius/             # Acervo de literatura (84 fontes + índice LSA)
+│   ├── pesos/              # Pesos de controle (.npz)
+│   ├── provas/             # Validações do Campus e CHRONOS
+│   ├── redes/              # 5 redes neurais (METIS, MEDUZA, DAEDALUS, HERMES, CHAOS G3)
+│   ├── src/                # Código-fonte, Campus Vivo (campus.html) e 103 testes
+│   ├── executar_r113.sh    # Lançador oficial
+│   ├── LEIA_ME.md          # Manual técnico da edição R113
+│   └── SHA256SUMS          # Manifesto criptográfico de integridade
+├── assets/                 # Logo oficial ACRE e GIF do Campus Vivo
+├── .gitignore
+├── requirements.txt
 └── README.md
 ```

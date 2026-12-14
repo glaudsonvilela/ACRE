@@ -1,0 +1,323 @@
+{
+  "OLYMPUS_II": {
+    "sha256": "05d3eda3924b63ba46d0252994a074f1fdfe2d96f11b384c228c339a15d42dcb",
+    "checked": 87,
+    "total": 131,
+    "logs_ok": 131,
+    "mismatches": [],
+    "missing": [
+      ".bootstrap.lock",
+      ".olympus-ii",
+      "indice_gpu/lsa.npz",
+      "main-full-s42/daedalus/resume/A.pt",
+      "main-full-s42/daedalus/resume/B.pt",
+      "main-full-s42/hermes/resume/A.pt",
+      "main-full-s42/hermes/resume/B.pt",
+      "main-full-s42/meduza/resume/A.pt",
+      "main-full-s42/meduza/resume/B.pt",
+      "main-full-s42/metis/resume/A.pt",
+      "main-full-s42/metis/resume/B.pt",
+      "main-small-s42/daedalus/resume/A.pt",
+      "main-small-s42/daedalus/resume/B.pt",
+      "main-small-s42/hermes/resume/A.pt",
+      "main-small-s42/hermes/resume/B.pt",
+      "main-small-s42/meduza/resume/A.pt",
+      "main-small-s42/meduza/resume/B.pt",
+      "main-small-s42/metis/resume/A.pt",
+      "main-small-s42/metis/resume/B.pt",
+      "pilot-full-s42/daedalus/resume/A.pt",
+      "pilot-full-s42/daedalus/resume/B.pt",
+      "pilot-full-s42/hermes/resume/A.pt",
+      "pilot-full-s42/hermes/resume/B.pt",
+      "pilot-full-s42/meduza/resume/A.pt",
+      "pilot-full-s42/meduza/resume/B.pt",
+      "pilot-full-s42/metis/resume/A.pt",
+      "pilot-full-s42/metis/resume/B.pt",
+      "pilot-small-s42/daedalus/resume/A.pt",
+      "pilot-small-s42/daedalus/resume/B.pt",
+      "pilot-small-s42/hermes/resume/A.pt",
+      "pilot-small-s42/hermes/resume/B.pt",
+      "pilot-small-s42/meduza/resume/A.pt",
+      "pilot-small-s42/meduza/resume/B.pt",
+      "pilot-small-s42/metis/resume/A.pt",
+      "pilot-small-s42/metis/resume/B.pt",
+      "run.lock",
+      "sanity-full-s42/daedalus/resume/A.pt",
+      "sanity-full-s42/daedalus/resume/B.pt",
+      "sanity-full-s42/hermes/resume/A.pt",
+      "sanity-full-s42/hermes/resume/B.pt",
+      "sanity-full-s42/meduza/resume/A.pt",
+      "sanity-full-s42/meduza/resume/B.pt",
+      "sanity-full-s42/metis/resume/A.pt",
+      "sanity-full-s42/metis/resume/B.pt"
+    ],
+    "archives": {
+      "main-full-s42": {
+        "zip": "e9f0f8235572d4b28682849db050ca2249c510ff6360911f873b7ced77d28736",
+        "models": {
+          "daedalus": {
+            "parameters": 16002752,
+            "epoch": 6,
+            "step": 3072,
+            "sha256": "3bd3dd790f328a5cd4b1a5f05d776fcdc19047be49582a0482af3e16eee4d27c",
+            "spec_sha": "d4aab9346471dc8690b01ed3fdcc4f979384331f420f22bf7343393caf390fbb",
+            "validation_loss": 0.011384814977645874,
+            "resume_ref": "57e344cad46098522bcf35564793d08213ef5446c212c67e0614148a57d3c917"
+          },
+          "hermes": {
+            "parameters": 995708,
+            "epoch": 6,
+            "step": 3072,
+            "sha256": "dbd2a77a9344357ca48252d590cc4a40da9a2f084ce55370b3eb148e58911ff1",
+            "spec_sha": "39bed8f013416833284058c303d93b8695287acddfbd28512bc4b43fecce7702",
+            "validation_loss": 0.06099026836454868,
+            "resume_ref": "cedb80c57a03e6e7231f6dc6d15f29b95e5d23df371eb743a4f39ecfebdae0c7"
+          },
+          "meduza": {
+            "parameters": 2196192,
+            "epoch": 6,
+            "step": 3072,
+            "sha256": "5d855ae69b26285e314091d918c15ca048aa245ce29892ca3faeb6a78f72f7bd",
+            "spec_sha": "73d17969c2387a91c54b0e0476725506156e90c668083ae007f09b4b0a7a1d50",
+            "validation_loss": 0.018804389983415604,
+            "resume_ref": "6f5c2dde7a596fcc91b9f7c58bdecb45a1b72e75b7b22c8aa0cb90ca83ba708e"
+          },
+          "metis": {
+            "parameters": 9305348,
+            "epoch": 6,
+            "step": 3072,
+            "sha256": "1cb197e945aba4de32c7b890d6699fa0e583e9931494e397e226fa6bd9e8a408",
+            "spec_sha": "bc797f1a815f2c8e75e8ad0b8f7b3a982563a3d7e3509e32f8c096345fc4d555",
+            "validation_loss": 0.029459387995302677,
+            "resume_ref": "682df792e58c6396d691f699c7103dfa60d3bb4da788a5a010213ea9fe61d497"
+          }
+        }
+      },
+      "main-small-s42": {
+        "zip": "68868da631af3186d1aa3ff8e39774b2f264e85ead94c0805bec8c5d82bc239c",
+        "models": {
+          "daedalus": {
+            "parameters": 3991336,
+            "epoch": 6,
+            "step": 3072,
+            "sha256": "18fbbbde83cef6fb9c12344d1e27c1f2d0b0e91354e43c1082e5ff0fccc41f7b",
+            "spec_sha": "5b53667a6686f7816e7f35e08ca117a30964fd6dacd65946ff8254c3ea31a354",
+            "validation_loss": 0.013717340305447578,
+            "resume_ref": "b4f119f6833455442de8d3b594e0798fa95ae353af6533e7bb1e052d2074dee2"
+          },
+          "hermes": {
+            "parameters": 71180,
+            "epoch": 6,
+            "step": 3072,
+            "sha256": "08346e5998856b897a1e003fe287e64c5dde05faf818aabf2705fc5bdff5929a",
+            "spec_sha": "d38f3ca312f7e1096bc160c172282b1d0b978a3317fd71e41a92fc5a90f14686",
+            "validation_loss": 0.12320493906736374,
+            "resume_ref": "96eb882233206c543ea680ffb985d7f5ccecf02a51743ec9e2fc42f4deb0ecfe"
+          },
+          "meduza": {
+            "parameters": 109128,
+            "epoch": 6,
+            "step": 3072,
+            "sha256": "4350815d2d5c3acd0938fad17a30ab48928e1ec731856662e7278881075734b1",
+            "spec_sha": "1e3a5863d531fe596fcf9339fd5e8520d0cf671c5ae026ea6cda2d5677547706",
+            "validation_loss": 0.025585842318832874,
+            "resume_ref": "5cf802133cfee23b5d0e032c02f83cef6a915fe16c3ae5e0c79325022eb51be2"
+          },
+          "metis": {
+            "parameters": 504588,
+            "epoch": 5,
+            "step": 3072,
+            "sha256": "d90aec82420ae1a6b085e5474f40e77ac043ddf643732e229908a09e4710cfbf",
+            "spec_sha": "c4f59a7d426d3be9f226777897e14420d76405c9f49b27ce1060cbfa309a7fd8",
+            "validation_loss": 0.041935913264751434,
+            "resume_ref": "95ae738fac515ce9cf22de87f5219dd01a29eb89dbe5c29a0419e19bfc0a6ef5"
+          }
+        }
+      },
+      "pilot-full-s42": {
+        "zip": "c5c6ef24d636e4a118a905c29c9a0b234c42da510733f9b1031c5635c020f24f",
+        "models": {
+          "daedalus": {
+            "parameters": 16002752,
+            "epoch": 2,
+            "step": 64,
+            "sha256": "e61f22418e7ef79dbd266370b6134154ed37d7fb33ac29c25125523051f64213",
+            "spec_sha": "d4aab9346471dc8690b01ed3fdcc4f979384331f420f22bf7343393caf390fbb",
+            "validation_loss": 0.20962925255298615,
+            "resume_ref": "4cc1175d730d008217ebbf6b79bcf6b75ec5461afc5af66f7bc77ec811467514"
+          },
+          "hermes": {
+            "parameters": 995708,
+            "epoch": 2,
+            "step": 64,
+            "sha256": "9c4176469e8100ad64fc5c1aa7f19c3b12575e7dc4b3b25bdf4cc175bb01063f",
+            "spec_sha": "39bed8f013416833284058c303d93b8695287acddfbd28512bc4b43fecce7702",
+            "validation_loss": 0.6954873204231262,
+            "resume_ref": "cb8930b7cddf0426d894336f017cbc3a5090c434c4b791b39b597ff46b410aaa"
+          },
+          "meduza": {
+            "parameters": 2196192,
+            "epoch": 2,
+            "step": 64,
+            "sha256": "cde6c566c4b9c6b5c7a167837b3be3074dda768881b7da24e2c995f35f54180d",
+            "spec_sha": "73d17969c2387a91c54b0e0476725506156e90c668083ae007f09b4b0a7a1d50",
+            "validation_loss": 0.23635849356651306,
+            "resume_ref": "27438cb64b7eec6587399de409e8d872f1568d2f7a1122236060ff8073d6e291"
+          },
+          "metis": {
+            "parameters": 9305348,
+            "epoch": 2,
+            "step": 64,
+            "sha256": "c9b2fa99edd7b7aae64c1c241b95ccf9a01314bbd52b2d75519cd24921fdbdfa",
+            "spec_sha": "bc797f1a815f2c8e75e8ad0b8f7b3a982563a3d7e3509e32f8c096345fc4d555",
+            "validation_loss": 0.3252089321613312,
+            "resume_ref": "17577f635d2d1b69db1dc66caa74249d1e0c76ec5dee47aec751e313b564601f"
+          }
+        }
+      },
+      "pilot-small-s42": {
+        "zip": "32a9caa759287b68d5b6b7a0d54907b17d6f5a5c097319da71977b705a3ab887",
+        "models": {
+          "daedalus": {
+            "parameters": 3991336,
+            "epoch": 2,
+            "step": 64,
+            "sha256": "2b2d02c2b48a694325aeeb3d595ec6b0208c0d5d1d66a79c80a7cdf490ab261f",
+            "spec_sha": "5b53667a6686f7816e7f35e08ca117a30964fd6dacd65946ff8254c3ea31a354",
+            "validation_loss": 0.3878955543041229,
+            "resume_ref": "2e100ed88eb10818dfe61d1206b4354c613bbf401dac3fa43626030827c8bb9e"
+          },
+          "hermes": {
+            "parameters": 71180,
+            "epoch": 2,
+            "step": 64,
+            "sha256": "57bf72d6e06a07867ed05b5018b0eac2f843d99c4a034837952dd65e2889d094",
+            "spec_sha": "d38f3ca312f7e1096bc160c172282b1d0b978a3317fd71e41a92fc5a90f14686",
+            "validation_loss": 1.0974162817001343,
+            "resume_ref": "75afcc3d99f15f97bfa0523d45862abc39c28f0ac685bbe42a5a5c97e4548a81"
+          },
+          "meduza": {
+            "parameters": 109128,
+            "epoch": 2,
+            "step": 64,
+            "sha256": "37ff73a64462046599ac6fddbd4fd5c2cb6fe8d63a26d61cae6daf4c2be5a39b",
+            "spec_sha": "1e3a5863d531fe596fcf9339fd5e8520d0cf671c5ae026ea6cda2d5677547706",
+            "validation_loss": 0.44067060947418213,
+            "resume_ref": "2b324f9fdd4c82eac57141eb7c8131054c70f00e25fc818c5fa94411e7e3b214"
+          },
+          "metis": {
+            "parameters": 504588,
+            "epoch": 2,
+            "step": 64,
+            "sha256": "e11be3ca43f8bb08d4f6d9964f298cef1f2cad7922e3456b629ba14d8ce7fcbc",
+            "spec_sha": "c4f59a7d426d3be9f226777897e14420d76405c9f49b27ce1060cbfa309a7fd8",
+            "validation_loss": 0.4797298014163971,
+            "resume_ref": "9e48c29afc2008bdbbc0ad6058d4e3eaf51ba2faaf798d986f276465c53f9f7d"
+          }
+        }
+      },
+      "sanity-full-s42": {
+        "zip": "b9bea698f1f2916704ce40ca0374ad14c63b1fd4b2c9d5fac8390c89719398f6",
+        "models": {
+          "daedalus": {
+            "parameters": 16002752,
+            "epoch": 2,
+            "step": 8,
+            "sha256": "0b8e622409894457395af64a8aeab998ac5ae976b4d8de13a7cf8d5758554780",
+            "spec_sha": "d4aab9346471dc8690b01ed3fdcc4f979384331f420f22bf7343393caf390fbb",
+            "validation_loss": 1.1148948669433594,
+            "resume_ref": "4ce2efff58611ed4fe1a41944fad432554649b1416ae38e1b923d30ad7763c31"
+          },
+          "hermes": {
+            "parameters": 995708,
+            "epoch": 2,
+            "step": 8,
+            "sha256": "c558c508249a3dcd9ce94830bf0cae005fbd355c80ae2f8352a4a5f319b15306",
+            "spec_sha": "39bed8f013416833284058c303d93b8695287acddfbd28512bc4b43fecce7702",
+            "validation_loss": 1.47062087059021,
+            "resume_ref": "b7320ffeaf36c64ca681094c62a7417885a5d8a560f0032bd2c5f27cf450013e"
+          },
+          "meduza": {
+            "parameters": 2196192,
+            "epoch": 2,
+            "step": 8,
+            "sha256": "123ea63d74042058ef8016350faf262a48119eedba47d49da1afb5bda5cc27e9",
+            "spec_sha": "73d17969c2387a91c54b0e0476725506156e90c668083ae007f09b4b0a7a1d50",
+            "validation_loss": 0.8882018327713013,
+            "resume_ref": "2fdd716c448fe8070eef4387c1d1ebd4ea101e2718d2d13e19902538de1a5f22"
+          },
+          "metis": {
+            "parameters": 9305348,
+            "epoch": 2,
+            "step": 8,
+            "sha256": "9f1aca707877370efead428eae92ac74e0ac2228ab971ba371584df2f9b1d49f",
+            "spec_sha": "bc797f1a815f2c8e75e8ad0b8f7b3a982563a3d7e3509e32f8c096345fc4d555",
+            "validation_loss": 1.1174362897872925,
+            "resume_ref": "2fb530124ff294e812245c02d259d20e7c096c5ef6dd171f4bc43a1913cd6bd6"
+          }
+        }
+      }
+    }
+  },
+  "CHAOS_G3": {
+    "sha256": "162010925b5a2ccfc212d3f0f47ee9462a7d7f5bf94e0ee182e3183b46866dae",
+    "checked": 22,
+    "total": 30,
+    "logs_ok": 30,
+    "mismatches": [],
+    "missing": [
+      ".chaos-g3",
+      "cuda-main-s42/resume/A.pt",
+      "cuda-main-s42/resume/B.pt",
+      "cuda-pilot-s42/resume/A.pt",
+      "cuda-pilot-s42/resume/B.pt",
+      "cuda-sanity-s42/resume/A.pt",
+      "cuda-sanity-s42/resume/B.pt",
+      "run.lock"
+    ],
+    "archives": {
+      "cuda-main-s42": {
+        "zip": "3b526f7bce10ee7f23b0b55190a2bfc7560ed653f41789bc0379de36937ec054",
+        "models": {
+          "chaos": {
+            "parameters": 8000000,
+            "epoch": 6,
+            "step": 3072,
+            "sha256": "7f89eac66c9269d1db3814f42957ad420dccfbd7570313c550c59f39315669fd",
+            "spec_sha": "a5291b7d60fa9beb7766a5f6aa470aa46bfe013f7ea47c4979362e0e9545cdb4",
+            "validation_loss": 0.2259724274277687,
+            "resume_ref": "2fff64588741a849ee3f532bb11e8e4d76ee74820a3c6fe2dcbe81bea2edf24d"
+          }
+        }
+      },
+      "cuda-pilot-s42": {
+        "zip": "802859f5bb45a91d936b781fa136af038a1678dbe79fb7f9cbd5b88035b06d4a",
+        "models": {
+          "chaos": {
+            "parameters": 8000000,
+            "epoch": 2,
+            "step": 64,
+            "sha256": "816767761a768b952ef51bc366c4e1b2cb9b865d30d417152498c2ae9ba97a7c",
+            "spec_sha": "a5291b7d60fa9beb7766a5f6aa470aa46bfe013f7ea47c4979362e0e9545cdb4",
+            "validation_loss": 0.9081438541412353,
+            "resume_ref": "5ca731bb156f482d22ec4349f591ac645a46c1d3d9520e7badae1973952457b1"
+          }
+        }
+      },
+      "cuda-sanity-s42": {
+        "zip": "891db1ac5e1aefbba25748d6f88ac341c7fd8eaba2e9373753df6cefa0e2c436",
+        "models": {
+          "chaos": {
+            "parameters": 8000000,
+            "epoch": 2,
+            "step": 8,
+            "sha256": "0eacd753c08396ad16dcfe22cf90101ebfc07be3784a9625b57f5b8dd27385f9",
+            "spec_sha": "a5291b7d60fa9beb7766a5f6aa470aa46bfe013f7ea47c4979362e0e9545cdb4",
+            "validation_loss": 2.2090964555740356,
+            "resume_ref": "60d9b46f22c0732d57ab89b98da4d77c6ade7d54702219ec4c7790e7470052ff"
+          }
+        }
+      }
+    }
+  }
+}

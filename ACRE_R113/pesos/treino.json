@@ -1,0 +1,209 @@
+{
+  "mission": "b1ce6cd379c166bafc6f086672f6ee5f8de1fca81f9868d0bd20cfe20d23a458",
+  "vocabulary": "9dbb8881b90373a4effa0b3d7d3978c85a85e33c71eb656d5a6be14f549ab634",
+  "origin": "random_init",
+  "scope": "currículo sintético de decisões e gramática, sem resultados de carteira",
+  "torch": "2.15.0+cpu",
+  "splits": [
+    {
+      "n": 16384,
+      "sha": "e1068fe5fae440b9057dad7cb1649b7b418cd99d7b6b7d8bd72a76e12ada83c9"
+    },
+    {
+      "n": 2048,
+      "sha": "c00b71b30756740e2f2757c8a489606609d54623918f009f714688eb1193caef"
+    },
+    {
+      "n": 4096,
+      "sha": "dc377110bd606cffca2cfec25b33cfdaaa2e56be8fdfa231c33da916cdcf5d51"
+    },
+    {
+      "n": 2048,
+      "sha": "a0b0112b39f6f0e9ecde4260ea074fd27bd230af9389aa39c6ba2d3bef8254f4"
+    }
+  ],
+  "models": {
+    "hermes": {
+      "parameters": 19206,
+      "seed": 111800,
+      "epochs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "selected": 1,
+      "initial_test": {
+        "n": 4096,
+        "exact": 0.13720703125,
+        "per_token": [
+          0.13720703125
+        ],
+        "false_wait": null
+      },
+      "test": {
+        "n": 4096,
+        "exact": 1.0,
+        "per_token": [
+          1.0
+        ],
+        "false_wait": null
+      },
+      "stress": {
+        "n": 2048,
+        "exact": 1.0,
+        "per_token": [
+          1.0
+        ],
+        "false_wait": null
+      },
+      "sha256": "ca8eb3714a01d5330f8bef41895ac3b2ef76df0a6bef0fd026ebe86cc73876de"
+    },
+    "meduza": {
+      "parameters": 19011,
+      "seed": 111801,
+      "epochs": [
+        0.98681640625,
+        0.9990234375,
+        0.95849609375,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "selected": 4,
+      "initial_test": {
+        "n": 4096,
+        "exact": 0.391357421875,
+        "per_token": [
+          0.391357421875
+        ],
+        "false_wait": 0
+      },
+      "test": {
+        "n": 4096,
+        "exact": 1.0,
+        "per_token": [
+          1.0
+        ],
+        "false_wait": 0
+      },
+      "stress": {
+        "n": 2048,
+        "exact": 1.0,
+        "per_token": [
+          1.0
+        ],
+        "false_wait": 0
+      },
+      "sha256": "f83467a1963c5feeb9464166104364578930641bb71a0cf386af0fe49707ebbb"
+    },
+    "metis": {
+      "parameters": 19336,
+      "seed": 111802,
+      "epochs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "selected": 1,
+      "initial_test": {
+        "n": 4096,
+        "exact": 0.122314453125,
+        "per_token": [
+          0.122314453125
+        ],
+        "false_wait": null
+      },
+      "test": {
+        "n": 4096,
+        "exact": 1.0,
+        "per_token": [
+          1.0
+        ],
+        "false_wait": null
+      },
+      "stress": {
+        "n": 2048,
+        "exact": 1.0,
+        "per_token": [
+          1.0
+        ],
+        "false_wait": null
+      },
+      "sha256": "cd8268b8e4abc465c22dc71e946e02e4ac0d068fe42ffd1e7dc0f45fe46a29ee"
+    },
+    "daedalus": {
+      "parameters": 19531,
+      "seed": 111803,
+      "epochs": [
+        0.99755859375,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "selected": 2,
+      "initial_test": {
+        "n": 4096,
+        "exact": 0.002685546875,
+        "per_token": [
+          0.228759765625,
+          0.291015625,
+          0.1787109375
+        ],
+        "false_wait": null
+      },
+      "test": {
+        "n": 4096,
+        "exact": 1.0,
+        "per_token": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "false_wait": null
+      },
+      "stress": {
+        "n": 2048,
+        "exact": 1.0,
+        "per_token": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "false_wait": null
+      },
+      "sha256": "c849bc7d1e2afe78f5a24270f5173309fc4e8418675c528a0c83c56e3b4b6d86"
+    }
+  }
+}

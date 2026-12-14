@@ -1,0 +1,9 @@
+{
+ "tipo":"Regressão em dados já vistos. Só PAPER e API simulada.",
+ "semente":42,"populacao":100,"ciclos":149,
+ "janelas":{"b4c0720":["g84_controle","so_economia","so_nemotron","conjunto"],"referencia3610":["g84_controle","conjunto"]},
+ "hipoteses":["Excluir prêmios por pesquisa ou prejuízo além de estorno limitado","Superar o teto anterior quando existirem oportunidades, preservar a validade local e reabrir após falhas transitórias"],
+ "medidas":["prêmios sem avanço do saldo","reembolsos acima do custo","conservação e prova por prêmio","chamadas, válidas e aplicadas"],
+ "efeitos_cruzados":["saldo líquido por mercado contra o controle e ficar fora","ganhos, abstenções, congelamentos, pendências, padrões e contratos"],
+ "decisao":"Rejeitar se falharem saldos, cronologia, reexecução ou critérios de pagamento. Diferenças de lucro e diversidade são exploratórias. Preservar a R112 e não promover rentabilidade sem teste prospectivo. A API simulada não mede qualidade do modelo externo."
+}
