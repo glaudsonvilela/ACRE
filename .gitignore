@@ -12,9 +12,10 @@ __pycache__/
 venv/
 env/
 
-# Runtime outputs, sessions, logs, and locks (never inside ACRE_R113 package)
+# Runtime outputs, sessions, logs, and locks (never inside ACRE_R121 package)
 R112-DADOS/
 R113-*/
+R121-*/
 runs/
 treinamento/
 *-backup-*/
